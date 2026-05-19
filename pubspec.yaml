@@ -1,0 +1,31 @@
+name: ecommerce_6
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.2.2 # Sudah terdaftar dengan aman di sini, Rek!
+  shared_preferences: ^2.5.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Perbaikan folder assets bawaan proyekmu tetap terjaga dengan aman
+  assets:
+    - assets/electronics/
+    - assets/fashion/
+    - assets/sports/
+    # Jika kamu nanti punya foto di folder utama assets, tambahkan juga:
+    # - assets/
